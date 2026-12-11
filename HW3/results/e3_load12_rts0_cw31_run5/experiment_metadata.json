@@ -1,0 +1,19 @@
+{
+  "experiment_id": "L12000-R0-P1500-C31-S30911-N5",
+  "simulator_version": "1.0.0",
+  "ns3_version": "3.46.1",
+  "executed_at_utc": "2026-12-11T07:24:31Z",
+  "standard": "IEEE 802.11n",
+  "transport": "UDP uplink",
+  "channel_width_mhz": 20,
+  "offered_load_mbps": 12.000000000,
+  "rts": 0,
+  "packet_size_bytes": 1500,
+  "cwmin": 31,
+  "seed": 30911,
+  "run": 5,
+  "simulation_time_s": 60,
+  "traffic_start_s": 1,
+  "measurement_start_s": 5,
+  "measurement_end_s": 60
+}

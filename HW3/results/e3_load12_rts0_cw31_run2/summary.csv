@@ -1,0 +1,2 @@
+experiment_id,offered_load_mbps,rts,packet_size_bytes,cwmin,seed,run,measurement_s,tx_packets,rx_packets,rx_payload_bytes,delay_sum_ns,aggregate_throughput_mbps,avg_delay_ms,pdr,tx_data_attempts,retransmissions,ap_phy_rx_failures,ap_airtime_fraction
+L12000-R0-P1500-C31-S30911-N2,12.000000000,0,1500,31,30911,2,55.000000000,54999,48589,72883500,22013165777582,10.601236364,453.048339698,0.883452426,82955,30075,34063,0.716752581

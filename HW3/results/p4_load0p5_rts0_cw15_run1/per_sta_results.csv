@@ -1,0 +1,3 @@
+experiment_id,sta,offered_load_mbps,tx_packets,rx_packets,rx_payload_bytes,delay_sum_ns,throughput_mbps,avg_delay_ms,pdr,tx_data_attempts,retransmissions,ap_phy_rx_failures
+L500-R0-P1500-C15-S30911-N1,STA-1,0.250000000,1146,1145,1717500,760458939,0.249818182,0.664156279,0.999127400,1269,123,124
+L500-R0-P1500-C15-S30911-N1,STA-2,0.250000000,1146,1145,1717500,750474290,0.249818182,0.655436061,0.999127400,1273,127,128
